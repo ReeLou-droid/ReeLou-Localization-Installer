@@ -1,0 +1,13 @@
+/build/
+/payload/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.log
+*.jsonl
+*.bak
+*.pfx
+*.cer
+*.key
+.env
